@@ -1,0 +1,218 @@
+{
+  "source_sheet": "обработанное (2)",
+  "n_cells": 26881,
+  "n_modified": 3982,
+  "modified_share": 0.14813437000111604,
+  "form_counts": {
+    "Бал": 1689,
+    "Ком": 999,
+    "Бал+": 1379,
+    "Ком+": 586
+  },
+  "form_records": 4653,
+  "n_building_address_groups": 97,
+  "n_stair_cells": 2223,
+  "duplicated_positions_excess": 33,
+  "repeated_position_keys": 32,
+  "n_conflicting_contact_codes": 33,
+  "n_modified_without_contact_code": 111,
+  "side_counts": {
+    "лицо": 12005,
+    "бок1": 1387,
+    "спина": 12110,
+    "бок2": 1379
+  },
+  "condition_counts": {
+    "Исправный": 25315,
+    "Аварийный": 717,
+    "Исправленный": 489,
+    "Типовой": 360
+  },
+  "material_counts": {
+    "кирпичный": 6334,
+    "прочее/неизвестно": 8273,
+    "блочный": 114,
+    "панельный": 11189,
+    "панельно-кирпичный": 971
+  },
+  "ml_cells_after_excluding_staircases": 24658,
+  "ml_positive_count": 3978,
+  "ml_positive_rate": 0.16132695271311542,
+  "room_positive_rate": 0.05085570605888556,
+  "by_side_rates": {
+    "лицо": {
+      "any_extension_rate_excl_staircases": 0.2215787869551966,
+      "commercial_ground_floor_rate": 0.10965372507869885,
+      "eligible_n": 9843,
+      "ground_n": 1906
+    },
+    "спина": {
+      "any_extension_rate_excl_staircases": 0.13931376601901613,
+      "commercial_ground_floor_rate": 0.1615550755939525,
+      "eligible_n": 12095,
+      "ground_n": 2315
+    },
+    "бок1": {
+      "any_extension_rate_excl_staircases": 0.039735099337748346,
+      "commercial_ground_floor_rate": 0.09854014598540146,
+      "eligible_n": 1359,
+      "ground_n": 274
+    },
+    "бок2": {
+      "any_extension_rate_excl_staircases": 0.0426157237325496,
+      "commercial_ground_floor_rate": 0.09252669039145907,
+      "eligible_n": 1361,
+      "ground_n": 281
+    }
+  },
+  "ml_metrics": {
+    "logreg": {
+      "pooled_oof_roc_auc": 0.641607619713064,
+      "pooled_oof_average_precision": 0.2138042940178031,
+      "oof_brier": 0.1316030555657661,
+      "pooled_precision_at_top_20pct": 0.22672885824376393,
+      "pooled_recall_at_top_20pct": 0.28104575163398693,
+      "pooled_lift_top_20pct": 1.4053997452425167,
+      "folds": [
+        {
+          "fold": 1,
+          "train_n": 19711,
+          "test_n": 4947,
+          "test_prevalence": 0.1712,
+          "roc_auc": 0.684,
+          "pr_auc": 0.2536,
+          "brier": 0.1341,
+          "precision_at_20pct": 0.2869,
+          "lift_at_20pct": 1.6755
+        },
+        {
+          "fold": 2,
+          "train_n": 19713,
+          "test_n": 4945,
+          "test_prevalence": 0.1503,
+          "roc_auc": 0.6476,
+          "pr_auc": 0.201,
+          "brier": 0.1247,
+          "precision_at_20pct": 0.1891,
+          "lift_at_20pct": 1.2584
+        },
+        {
+          "fold": 3,
+          "train_n": 19699,
+          "test_n": 4959,
+          "test_prevalence": 0.1722,
+          "roc_auc": 0.5799,
+          "pr_auc": 0.1968,
+          "brier": 0.1434,
+          "precision_at_20pct": 0.1976,
+          "lift_at_20pct": 1.1473
+        },
+        {
+          "fold": 4,
+          "train_n": 19802,
+          "test_n": 4856,
+          "test_prevalence": 0.1654,
+          "roc_auc": 0.6886,
+          "pr_auc": 0.2493,
+          "brier": 0.1307,
+          "precision_at_20pct": 0.2706,
+          "lift_at_20pct": 1.6363
+        },
+        {
+          "fold": 5,
+          "train_n": 19707,
+          "test_n": 4951,
+          "test_prevalence": 0.1476,
+          "roc_auc": 0.629,
+          "pr_auc": 0.1975,
+          "brier": 0.125,
+          "precision_at_20pct": 0.2149,
+          "lift_at_20pct": 1.4557
+        }
+      ]
+    },
+    "catboost": {
+      "pooled_oof_roc_auc": 0.6902820991760291,
+      "pooled_oof_average_precision": 0.27153549915108954,
+      "oof_brier": 0.12810646531937003,
+      "pooled_precision_at_top_20pct": 0.29831677144595414,
+      "pooled_recall_at_top_20pct": 0.36978381096028157,
+      "pooled_lift_top_20pct": 1.8491440297421662,
+      "folds": [
+        {
+          "fold": 1,
+          "train_n": 19711,
+          "test_n": 4947,
+          "test_prevalence": 0.1712,
+          "roc_auc": 0.7383,
+          "pr_auc": 0.3305,
+          "brier": 0.1283,
+          "precision_at_20pct": 0.3576,
+          "lift_at_20pct": 2.0885
+        },
+        {
+          "fold": 2,
+          "train_n": 19713,
+          "test_n": 4945,
+          "test_prevalence": 0.1503,
+          "roc_auc": 0.7012,
+          "pr_auc": 0.2762,
+          "brier": 0.1201,
+          "precision_at_20pct": 0.274,
+          "lift_at_20pct": 1.8237
+        },
+        {
+          "fold": 3,
+          "train_n": 19699,
+          "test_n": 4959,
+          "test_prevalence": 0.1722,
+          "roc_auc": 0.6003,
+          "pr_auc": 0.2259,
+          "brier": 0.1445,
+          "precision_at_20pct": 0.256,
+          "lift_at_20pct": 1.4868
+        },
+        {
+          "fold": 4,
+          "train_n": 19802,
+          "test_n": 4856,
+          "test_prevalence": 0.1654,
+          "roc_auc": 0.6907,
+          "pr_auc": 0.2743,
+          "brier": 0.1313,
+          "precision_at_20pct": 0.2881,
+          "lift_at_20pct": 1.742
+        },
+        {
+          "fold": 5,
+          "train_n": 19707,
+          "test_n": 4951,
+          "test_prevalence": 0.1476,
+          "roc_auc": 0.7194,
+          "pr_auc": 0.2866,
+          "brier": 0.1164,
+          "precision_at_20pct": 0.3189,
+          "lift_at_20pct": 2.1597
+        }
+      ]
+    }
+  },
+  "feature_importance_exploratory": {
+    "apartments": 22.398702048131238,
+    "side": 16.995034778227065,
+    "year": 14.508489127373098,
+    "h_position": 12.628635943291357,
+    "floor": 9.529733508021573,
+    "height": 8.22099749053558,
+    "relative_floor": 6.254689760912636,
+    "material": 6.233168317692689,
+    "row_index": 3.2305490258147267
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "catboost": "1.2.8",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,5 @@
+type,morans_i_mean,facade_asymmetry_mean,vertical_center_mean
+Balcony,0.089,0.112,3.30
+Balcony+,0.092,0.057,3.41
+Room,0.304,0.352,1.61
+Room+,0.239,0.396,1.68
