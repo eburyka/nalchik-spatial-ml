@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+.DS_Store
+*.pyc
+*.log
+.env
+
+# Local data and detailed row exports: publish only with permission
+data/data_boosting.csv
+results/*top20*.csv
